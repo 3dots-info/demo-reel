@@ -1,0 +1,1057 @@
+/* .reelsLists .Polaris-ShadowBevel>div,
+.reels-library-warp .Polaris-ShadowBevel>div {
+    padding: 0;
+} */
+
+
+.reelsLists .Polaris-ShadowBevel .Polaris-Box .Polaris-IndexFilters__TabsWrapper {
+    align-content: center;
+    padding: 0 6px;
+}
+
+
+/* Custom-comman css */
+.padding-6 {
+    padding: 6px;
+}
+
+.padding-8 {
+    padding: 8px;
+}
+
+.padding-12 {
+    padding: 12px;
+}
+
+.padding-16 {
+    padding: 16px;
+}
+
+.padding-32 {
+    padding: 32px;
+}
+
+.padding-right-6 {
+    padding-right: 6px;
+}
+
+.padding-left-right-16 {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.padding-top-bottom-8 {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.padding-top-bottom-12 {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.padding-top-bottom-16 {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.padding-top-bottom-32 {
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.padding-top-8 {
+    padding-top: 8px;
+}
+
+.padding-top-16 {
+    padding-top: 16px;
+}
+
+.padding-top-32 {
+    padding-top: 32px;
+}
+
+.padding-bottom-4 {
+    padding-bottom: 4px;
+}
+
+.padding-bottom-6 {
+    padding-bottom: 6px;
+}
+
+.padding-bottom-8 {
+    padding-bottom: 8px;
+}
+
+.padding-bottom-16 {
+    padding-bottom: 16px;
+}
+
+.padding-bottom-32 {
+    padding-bottom: 32px;
+}
+
+.margin-16 {
+    margin: 16px;
+}
+
+.margin-bottom-8 {
+    margin-bottom: 8px;
+}
+
+.margin-right-4 {
+    margin-right: 4px;
+}
+
+.margin-right-6 {
+    margin-right: 8px;
+}
+
+.margin-right-8 {
+    margin-right: 8px;
+}
+
+.margin-right-16 {
+    margin-right: 16px;
+}
+
+.margin-left-4 {
+    margin-left: 4px;
+}
+
+.margin-left-6 {
+    margin-left: 4px;
+}
+
+.margin-left-8 {
+    margin-left: 8px;
+}
+
+.margin-left-16 {
+    margin-left: 16px;
+}
+
+.margin-bottom-16 {
+    margin-bottom: 16px;
+}
+
+.margin-top-8 {
+    margin-top: 8px;
+}
+
+.margin-top-16 {
+    margin-top: 16px;
+}
+
+.no-padding {
+    padding: 0px;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.flex-direction {
+    flex-direction: column;
+}
+
+/* popup css start */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    width: 100%;
+    max-width: 620px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.title-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background-color: #F3F3F3;
+}
+
+.close-btn {
+    cursor: pointer;
+}
+
+.tab-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.tab-button-wrapper {
+    margin: 18px 0;
+}
+
+.modal-body {
+    padding: 12px;
+}
+
+.modal-bottom-btn {
+    display: flex;
+    justify-content: end;
+    padding: 16px;
+    border-top: 1px solid #E3E3E3;
+}
+
+.reels-library-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.reels-library-modal .modal {
+    width: 100%;
+    max-width: 400px;
+    height: 600px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tab-button-wrapper .Polaris-ButtonGroup__Item,
+.tab-button-wrapper .Polaris-Button {
+    width: 100%;
+    max-width: 100%;
+}
+
+.tab-button-wrapper .Polaris-Button[aria-pressed='true'] {
+    color: #fff;
+    background-color: #303030;
+}
+
+.tab-button-wrapper .Polaris-Button[aria-pressed='true'] svg {
+    fill: #fff;
+}
+
+.tab-button-inner {
+    display: flex;
+    column-gap: 8px;
+    align-items: center;
+}
+
+.addReelPopup-button-wrapper .Polaris-Button[aria-pressed='true'] {
+    color: #fff;
+    background-color: #303030;
+}
+
+.addReelPopup-button-wrapper .Polaris-Button[aria-pressed='true'] svg {
+    fill: #fff;
+}
+
+/* Mobile styles (default) */
+.addReelPopup-button-wrapper .btn-text {
+  display: inline;
+}
+
+.addReelPopup-button-wrapper .btn-icon-mobile {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+@media (max-width: 768px) {
+  .addReelPopup-button-wrapper .btn-text {
+    display: none;
+  }
+  
+  .addReelPopup-button-wrapper .btn-icon-mobile {
+    display: inline;
+  }
+}
+
+/* popup css end */
+
+/* .Polaris-IndexTable__EmptySearchResultWrapper {
+    padding: var(--p-space-400);
+    display: none;
+} */
+
+.pricing_active_btn button {
+    background: var(--Color-bg-fill-fill-success-secondary, #CDFEE1);
+    padding: 2px 10px;
+    min-height: auto;
+    border: 0;
+    box-shadow: inherit;
+}
+
+.pricing_active_btn button span {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 16px;
+
+}
+
+.price_plan_icon .Polaris-Icon {
+    margin: 0;
+    width: 16px;
+    min-width: 16px;
+    height: 16px;
+}
+
+.price_plan_icon .Polaris-Icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.price_plan_icon .Polaris-Text--root {
+    line-height: normal;
+}
+
+.plan_box_main .Polaris-ShadowBevel,
+.plan_box_main .Polaris-ShadowBevel .Polaris-Box {
+    height: 100%;
+}
+
+.plan_box_inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.plan_box_inner_head {
+    padding: 16px 12px 8px;
+    min-height: 148px;
+}
+
+.plan_box_inner_strip {
+    padding: 2px 0;
+}
+
+.plan_title {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+}
+
+.plans-price {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 36px;
+    color: #303030;
+    margin-top: 10px;
+}
+
+.plans-price span {
+    color: #616161;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 14.52px;
+    display: block;
+}
+
+.plans-price-month {
+    color: #616161;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 14.52px;
+}
+.price-feature-text {
+    background-color: #ebe8e77a;
+    padding: 5px 8px;
+    border-radius: 6px;
+}
+
+
+.payment-toggle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.toggle-switch {
+  display: flex;
+  background-color: #fff;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-button {
+  padding:8px 20px;
+  border: none;
+  background: transparent;
+  color: #444;
+  font-weight: 500;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.toggle-button.active {
+  background-color: #222;
+  color: white;
+}
+
+.save-text {
+  color: #2196f3;
+  font-style: italic;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.side_review_inner {
+    background-color: #EEEEEE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    border-radius: 8px;
+    padding: 0 10px;
+}
+
+.side_review {
+    padding: 10px;
+    min-width: 180px;
+}
+
+.plan_footer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+}
+
+/* Accordion css start */
+.accordion-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 16px; */
+}
+
+.ct_accordion-item .Polaris-Text--root {
+    font-size: 12px;
+    font-weight: 550;
+    line-height: 20px;
+}
+
+.ct_accordion-item {
+    margin-bottom: 4px;
+}
+
+.ct_accordion-item .accordion-title {
+    padding: 6px 6px;
+    border-radius: 8px 8px 0 0;
+    cursor: pointer;
+}
+
+.ct_accordion-item .accordion-content {
+    border: 1px solid #EBEBEB;
+    padding: 4px 20px 12px;
+    border-radius: 0 0 8px 8px;
+    border-top: 0;
+}
+
+.ct_accordion-item.active .accordion-title {
+    background-color: #EBEBEB;
+}
+
+.app-heading-btn .Polaris-Button.Polaris-Button:hover svg {
+    fill: rgb(255 255 255);
+}
+
+.renge_main {
+    border-bottom: 1px solid #DDDDDD;
+    display: flex;
+    justify-content: space-between;
+}
+
+.renge_main .heading_color_warp {
+    border: 1px solid #EBEBEB;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.renge_main .heading_color_warp button {
+    border: inherit;
+    background-color: inherit;
+    border-radius: 100% !important;
+    width: 20px;
+    height: 20px;
+}
+
+.renge_main .heading_color_warp .heading_color_select {
+    width: 24px !important;
+    height: 24px !important;
+    border: none;
+    outline: none;
+    padding: 0;
+    background: none;
+    border-radius: 50% !important;
+}
+
+.renge_main>* {
+    width: 100%;
+}
+
+.renge_main:last-child {
+    border-bottom: 0px solid #DDDDDD;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+/* Accordion css end */
+
+
+
+/* hardik css */
+.trim-btn {
+    display: flex;
+    justify-content: end;
+    text-align: right;
+}
+
+.trim-video-action .trim-video-action-warp .Polaris-LegacyCard {
+    outline: 0px;
+}
+
+.trim-video-action .trim-video-action-warp .Polaris-LegacyCard::before {
+    content: "";
+    border-radius: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+
+.status-btn-warpper,
+.status-btn-warpper .Polaris-ButtonGroup,
+.thumbnail-warp .Polaris-Thumbnail {
+    width: 100% !important;
+}
+
+.status-btn-warpper .Polaris-ButtonGroup .Polaris-ButtonGroup__Item {
+    width: 50% !important;
+}
+
+.status-btn-warpper .Polaris-ButtonGroup .Polaris-Button {
+    width: 100% !important;
+}
+
+.drop-zone-btn {
+    margin: auto;
+}
+
+.thumb-action {
+    margin-top: 16px;
+}
+
+.thumbnail-warp .thumb-action .Polaris-DropZone__Container {
+    display: flex;
+    justify-content: center;
+}
+
+.thumb-action .Polaris-LegacyStack {
+    margin: 16px;
+}
+
+.reelplaylist-template img,
+.reelplaylist-overlay img {
+    max-width: 120px;
+}
+
+.custom-design-reelplaylist-setting .Polaris-Grid-Cell .Polaris-Box .reset-setting-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reset-setting-btn {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    border-top: 1px solid #ebebeb;
+}
+
+.reset-setting-btn Button Span P {
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.reset-setting-btn Button,
+.reset-setting-btn .Polaris-Button:hover {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: none;
+    background: inherit;
+    background-color: inherit;
+}
+
+.reset-setting-btn button span {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.reset-setting-btn .Polaris-Icon {
+    margin: 0 !important;
+    width: auto;
+}
+
+
+.thumbnail-warp .Polaris-Thumbnail::before,
+.thumbnail-warp .Polaris-Thumbnail::after {
+    padding: 0;
+    margin-bottom: 50%;
+}
+
+button#create-new-view {
+    display: none !important;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    cursor: none;
+}
+
+.reel-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    line-height: 0;
+}
+
+.reel-delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    padding: 10px;
+    border-radius: 10px 0 0 10px;
+    background-color: #E3E3E3;
+    cursor: pointer;
+}
+
+.reels-sale-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 2px 8px;
+    font-size: 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    line-height: normal;
+    z-index: 10;
+}
+
+.reels-views {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    display: flex;
+    align-items: center;
+    background: rgb(6, 8, 26);
+    color: white;
+    max-width: 90px;
+    border-radius: 10px;
+    padding: 0px 5px;
+}
+
+.videoVibe-logo-wrapper {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 10;
+}
+
+.reels-title-here {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: normal;
+    z-index: 10;
+}
+
+/* .reel-overlay {
+    width: 100%;
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    right: 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: normal;
+    z-index: 10;
+    display: flex;
+    column-gap: 4px;
+} */
+
+.reel-overlay_inner {
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    /* left: 6px;
+    right: 6px; */
+    border-radius: 6px;
+    line-height: normal;
+    /* display: flex; */
+    column-gap: 4px;
+    overflow: hidden;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.831372549), transparent);
+}
+
+.reel-overlay_inner .reel_product_content {
+    width: 100%;
+    display: flex; 
+    column-gap: 10px; 
+    padding: 10px;
+    background-color: hsla(0, 0%, 100%, 0.2705882353);
+    backdrop-filter: blur(10px) saturate(1.5);
+}
+
+.reel-mobile-layout {
+    width: 100%;
+    max-width: 395px;
+    margin: 10px auto 16px;
+    border: 0.5px solid #e0d7d7;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+.checkbox-delete-duplicate {
+    position: fixed;
+    bottom: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 40;
+}
+
+.checkbox-btn {
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: #000;
+    background-color: #e3e3e3;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.status-btn-wrapper .Polaris-Button[aria-pressed='true'] {
+    background-color: var(--p-color-bg-fill-success-secondary);
+    color: var(--p-color-text-success);
+}
+
+.status-btn-wrapper .Polaris-Button[aria-pressed='true'] svg {
+    fill: #fff;
+}
+
+.status-btn-wrapper .Polaris-ButtonGroup__Item:nth-child(2) .Polaris-Button[aria-pressed='true'] {
+    color: #fff;
+    background-color: #303030;
+}
+
+.desktop-carousal-wrapper-inner:last-child {
+    margin-right: 0;
+}
+
+.Polaris-IndexFilters__ActionWrap {
+    display: none;
+    visibility: collapse;
+    opacity: 0;
+}
+
+.reels-slider-classic_main {
+    margin: -25px 0 0 0;
+    padding: 0 10px;
+    width: 100%;
+}
+
+.reel_pro_title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    width: 100%;
+    -webkit-box-orient: vertical;
+    position: relative;
+    display: inline-block;
+}
+
+.reel-overlay_inner .reels-slider-products-details {
+    width: calc(100% - 44px);
+}
+
+.classic-template video,
+.reel-overlay video {
+    border-radius: 6px 6px 0 0 !important;
+}
+
+.addReelPopup-button-wrapper .swiper-slide {
+    background-color: #000;
+    border-radius: 6px;
+    height: initial;
+}
+
+.table-checkbox-cell {
+    width: 80px;
+}
+
+.Polaris-Scrollable.Polaris-Scrollable--hasBottomShadow::after {
+    box-shadow: none;
+}
+
+.dashboard-analytics-wrapper .Polaris-Icon {
+    margin: 0;
+}
+
+.Polaris-Icon {
+    margin: unset !important;
+}
+
+.Polaris-Button--pressed.Polaris-Button--pressed,
+.Polaris-Button--pressed.Polaris-Button--pressed:hover,
+.Polaris-Button--pressed.Polaris-Button--pressed:active,
+.Polaris-Button--pressed.Polaris-Button--pressed:focus-visible svg {
+    fill: unset;
+}
+
+.addReelPopup-button-wrapper .Polaris-Button[aria-pressed='true'] svg {
+    fill: var(--p-color-bg-surface) !important;
+}
+
+.react-tel-input .country-list {
+    position: fixed !important;
+}
+
+.ct-welcome-page .Polaris-ShadowBevel::before {
+    z-index: 1;
+}
+
+.thumbnail-warp-inner {
+    position: relative;
+    width: 100%;
+    max-width: 150px;
+    min-width: 150px;
+    margin: 0px auto 16px;
+    /* min-height: 270px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6dfdf;
+
+    .remove-icon {
+        display: none;
+        position: absolute;
+        top: -7px;
+        right: -8px;
+        padding: 3px;
+        background-color: rgb(162 162 162);
+        cursor: pointer;
+        border-radius: 5px;
+    }
+}
+
+ .thumbnail-warp-inner:hover .remove-icon {
+    display: block;
+}
+
+.status-btn-wrapper {
+    display: flex;
+    /* justify-content: end; */
+}
+
+.Polaris-Scrollable.Polaris-Scrollable--hasBottomShadow::after {
+    box-shadow: none;
+}
+
+.spinner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: rgba(255, 255, 255, 0.7); */
+    z-index: 10;
+}
+
+.Polaris-Scrollable.Polaris-Scrollable--hasBottomShadow::after {
+    box-shadow: none;
+}
+
+.Polaris-Button--disclosure:not(.Polaris-Button--variantPlain, .Polaris-Button--variantMonochromePlain) {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.Polaris-Button--disclosure:not(.Polaris-Button--variantPlain, .Polaris-Button--variantMonochromePlain):hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.cropper {
+    height: 400px;
+    background: #DDD;
+}
+
+.playlist-video-dnd-wrapper {
+    margin-bottom: 16px;
+    cursor: move;
+}
+
+.playlist-video-wrapper {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px solid #e3dfdf;
+}
+
+.playlist-video-wrapper video {
+    width: 100%;
+    height: 100%;
+    
+}
+
+.most-popular-reel-wrapper {
+    width: 100%;
+    display: flex;
+    column-gap: 16px;
+}
+
+.most-popular-reel {
+    width: 100%;
+}
+.Polaris-IndexTable__TableCell:has(.polaris-ct-selector) { position: relative; }
+.Polaris-IndexTable__TableCell .polaris-ct-selector:before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+}
+.polaris-ct-selector > div {
+    position: relative;
+    z-index: 1;
+}
+
+.discount-price-percentage {
+    background-color: #000;
+    color: white;
+    font-size: 12px;
+    border-radius: 5px;
+    padding: 0 5px;
+    margin: 0px 0px 0px 5px;
+    width: fit-content;
+}
+
+.galleryType-item {
+    text-align: center;
+    display: block;
+    background-color: #f8f8f8;
+    border-radius: 5px;
+    border: 1px solid rgba(227, 227, 227, 1);
+    padding-bottom: 5px;
+    cursor: pointer;
+}
+
+.galleryType-item.active {
+    border: 2px solid rgb(14, 132, 222);
+}
+
+.reels_section .Polaris-Grid {
+    gap: unset !important;
+}
+
+.custom-pagination-bars {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.custom-bar {
+  cursor: pointer;
+  width: 30px;
+  height: 5px;
+  background: #e0e0e0;
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+
+.custom-bar.active {
+  background: #000;
+}
+
+.other-product-content {
+  display: flex;
+  gap: 10px;
+  scrollbar-width: thin;
+  overflow-x: auto;
+  padding: 3px;
+}
+
+.other-product-img-box {
+  width: 100%;
+  max-width: 50px;
+  min-width: 50px;
+  cursor: pointer;
+  max-height: 50px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px #e8e8e1;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.other-product-img-box.selected {
+  border-color: white;
+  box-shadow: 0 0 0px 2px red;
+}
+
+.other-product-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 4px;
+}
+
+.muteButton {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+.muteButton svg {
+  width: 100%;
+  height: 100%;
+}

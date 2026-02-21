@@ -1,0 +1,105 @@
+{{ 'swiper.css' | asset_url | stylesheet_tag }}
+
+<div id="ct_PP_Reels_main">
+    <div class="swiper_thumb ct-video-vibe">
+        <div class="ct-PP_Reels-heading"></div>
+        <div class="swiper ct_PP_Reels_swiper">
+            <div class="ct_PP_Reels_wrapper swiper-wrapper"></div>
+            <button class="vid_small_custom-prev">
+                <svg class="ct_next" viewBox="0 0 24 20">
+                    <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+                </svg>
+            </button>
+            <button class="vid_small_custom-next">
+                <svg class="ct_next" viewBox="0 0 24 20">
+                    <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="ct_PP_Full_Reels_main ct-video-vibe ct_VV_full_Video_Main">
+    <div class="ct-slide_close-btn">
+        <svg width="24" class="ct_closee" height="24" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0002 10.586L4.70718 3.29297L3.29297 4.70718L10.586 12.0002L3.29297 19.2933L4.70718 20.7075L12.0002 13.4145L19.2933 20.7075L20.7075 19.2933L13.4145 12.0002L20.7075 4.70723L19.2933 3.29302L12.0002 10.586Z"></path>
+        </svg>
+    </div>
+    <div
+        class="slider_main_icon"
+        style=" display: flex; width: 100%; position: absolute; justify-content: space-between; max-width: 910px; cursor: pointer; margin: 0 auto; "
+    >
+        <button class="vid_custom-prev">
+            <svg class="ct_next" viewBox="0 0 24 24">
+                <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+            </svg>
+        </button>
+        <button class="vid_custom-next">
+            <svg class="ct_next" viewBox="0 0 24 24">
+                <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+            </svg>
+        </button>
+    </div>
+    <div class="swiper ct_PP_full_reels_swiper ct_full_swiper">
+        <div class="ct_PP_full_reels_wrapper swiper-wrapper"></div>
+
+        <!-- loader -->
+        {% comment %} <div class="loader-container">
+            <!-- Web/Mobile Reel Area -->
+            <div class="skeleton-left">
+                <!-- Mobile-only elements will be injected here via JS if needed -->
+                <!-- For CSS-only, they are part of the main HTML and media query will show/hide -->
+                <div class="pause-button round_button"></div>
+                <div class="mute-button round_button"></div>
+                <div class="skeleton-profile-header">
+                    <div class="skeleton-grid">
+                        <div class="skeleton-avatar"></div>
+                        <div class="skeleton-section">
+                        <div class="skeleton-name"></div>
+                        <div class="skeleton-price"></div>
+                        </div>
+                    </div>
+                    <div class="skeleton-username"></div>
+                </div>
+            </div>
+            <!-- Web-only Content Details Area -->
+            <div class="skeleton-right">
+                <div class="skeleton-image-main"></div>
+                <div class="skeleton-line title"></div>
+                <div class="skeleton-line price"></div>
+                <div class="skeleton-text-area"></div>
+                <div class="skeleton-images-row">
+                    <div class="skeleton-image-thumb"></div>
+                    <div class="skeleton-image-thumb"></div>
+                    <div class="skeleton-image-thumb"></div>
+                    <div class="skeleton-image-thumb"></div>
+                </div>
+                <div class="skeleton-button"></div>
+            </div>
+        </div> {% endcomment %}
+    </div>
+    {% comment %} <div class="ct_VV_loader ct_pp_reels_loader">
+        <div class="ct_VV_loader_inner"><span></span></div>
+    </div> {% endcomment %}
+</div>
+
+<script src="{{ 'PP_Reels.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'swiper.js' | asset_url }}" defer="defer"></script>
+
+<script>
+  window.pageData = {
+    handle: "{{ page.handle }}",
+    title: "{{ page.title }}"
+  };
+</script>
+
+{% schema %}
+{
+    "name": "Product Page Reels",
+    "target": "section",
+    "enabled_on": { "templates": ["product"] },
+    "stylesheet": "fetch-playlist.css",
+    "javascript": "ct-common.js",
+    "settings": []
+}
+{% endschema %}

@@ -1,0 +1,189 @@
+{{ 'swiper.css' | asset_url | stylesheet_tag }}
+
+<style>
+  .swiper-carousel{position:relative;margin:0 auto;max-width:100%;overflow:hidden}.swiper-carousel .swiper-slide,.swiper-carousel swiper-slide{position:relative}
+:root {
+  --swiper-navigation-color: #fff;
+  --swiper-pagination-color: #fff;
+  --swiper-pagination-bullet-inactive-color: #fff;
+}
+
+.swiper-carousel {
+  padding-bottom: 32px;
+  max-width: 1200px;
+}
+.swiper-carousel .swiper-slide {
+  width: 520px;
+  height: 380px;
+  border-radius: 8px;
+  background: #18212b;
+  max-width: calc(100% - 48px);
+}
+.swiper-carousel .swiper-carousel-animate-opacity {
+  height: 100%;
+}
+.swiper-carousel .swiper-pagination-bullets {
+  bottom: 0;
+}
+.swiper-carousel img {
+  width: 100%;
+  height: auto;
+  display: block;
+  {% comment %} object-fit: cover; {% endcomment %}
+  border-radius: 8px;
+}
+.swiper-carousel .slide-content {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  bottom: 0;
+  padding: 88px 16px 24px;
+  box-sizing: border-box;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75));
+  border-radius: 0 0 8px 8px;
+}
+.swiper-carousel .slide-content h2 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 1.1;
+}
+.swiper-carousel .slide-content p {
+  margin: 8px 0 0;
+  opacity: 0.65;
+  font-size: 14px;
+  font-weight: 500;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.swiper-slide-inner {
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .swiper-carousel .swiper-button-next,
+.swiper-carousel .swiper-button-prev {
+    display: none !important;
+  }
+}
+</style>
+
+
+<div id="playlist-id" data-playlist-id="{{ block.settings.playlist_id }}">
+    <div id="ct-playlist-main">
+        <div class="swiper_thumb ct-video-vibe ct-shortVideo-main">
+            <div class="ct-video-vibe-heading"></div>
+            <div class="swiper ct_plylist_swiper" style="padding: 20px 0">
+                <div id="ct-playlist-wrapper" class="swiper-wrapper"></div>
+                <div class="ct-small-prev">
+                  <svg class="ct_next" viewBox="0 0 24 24">
+                    <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+                  </svg>
+                </div>
+                <div class="ct-small-next">
+                  <svg class="ct_next" viewBox="0 0 24 24">
+                    <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+                  </svg>
+                </div>
+            </div>
+            <div id="ct-playlist-grid-view"></div>
+        </div>
+    
+    
+        <div class="swiper_max ct-video-vibe ct_VV_full_Video_Main ct-full-playlist-main">
+            <div class="ct-slide_close-btn">
+                <svg class="ct_closee" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0002 10.586L4.70718 3.29297L3.29297 4.70718L10.586 12.0002L3.29297 19.2933L4.70718 20.7075L12.0002 13.4145L19.2933 20.7075L20.7075 19.2933L13.4145 12.0002L20.7075 4.70723L19.2933 3.29302L12.0002 10.586Z"></path>
+                </svg>
+            </div>
+            <div class="slider_main_icon" style=" display: flex; width: 100%; position: absolute; justify-content: space-between; max-width: 910px; cursor: pointer; margin: 0 auto; ">
+                <button class="vid_custom-prev">
+                    <svg class="ct_next" viewBox="0 0 24 24">
+                        <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+                    </svg>
+                </button>
+                <button class="vid_custom-next">
+                    <svg class="ct_next" viewBox="0 0 24 24">
+                        <path d="M15.54,11.29,9.88,5.64a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.95,5L8.46,17a1,1,0,0,0,0,1.41,1,1,0,0,0,.71.3,1,1,0,0,0,.71-.3l5.66-5.65A1,1,0,0,0,15.54,11.29Z"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="swiper ct_playlist_full_swiper ct_full_swiper">
+                <div id="ct-full-playlist-wrapper" class="swiper-wrapper"></div>
+
+                <!-- loader -->
+                {% comment %} <div class="loader-container">
+                  <!-- Web/Mobile Reel Area -->
+                  <div class="skeleton-left">
+                      <!-- Mobile-only elements will be injected here via JS if needed -->
+                      <!-- For CSS-only, they are part of the main HTML and media query will show/hide -->
+                      <div class="pause-button round_button"></div>
+                      <div class="mute-button round_button"></div>
+                      <div class="skeleton-profile-header">
+                          <div class="skeleton-grid">
+                            <div class="skeleton-avatar"></div>
+                            <div class="skeleton-section">
+                              <div class="skeleton-name"></div>
+                              <div class="skeleton-price"></div>
+                            </div>
+                          </div>
+                          <div class="skeleton-username"></div>
+                      </div>
+                  </div>
+
+                  <!-- Web-only Content Details Area -->
+                  <div class="skeleton-right">
+                      <div class="skeleton-image-main"></div>
+                      <div class="skeleton-line title"></div>
+                      <div class="skeleton-line price"></div>
+                      <div class="skeleton-text-area"></div>
+                      <div class="skeleton-images-row">
+                          <div class="skeleton-image-thumb"></div>
+                          <div class="skeleton-image-thumb"></div>
+                          <div class="skeleton-image-thumb"></div>
+                          <div class="skeleton-image-thumb"></div>
+                      </div>
+                      <div class="skeleton-button"></div>
+                  </div>
+                </div> {% endcomment %}
+            </div>
+            {% comment %} <div class="ct_VV_loader ct_playlist_loader">
+              <div class="ct_VV_loader_inner"><span></span></div>
+            </div> {% endcomment %}
+        </div>
+    </div>
+    
+    
+    {% comment %}
+    <div class="ct-video-vibe-watermark">Powered by Videovibe</div>
+    {% endcomment %}
+</div>
+
+<script src="{{ 'swiper.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'Playlist.js' | asset_url }}" defer="defer"></script>
+<script>
+  window.pageData = {
+    handle: "{{ page.handle }}",
+    title: "{{ page.title }}"
+  };
+</script>
+
+
+{% schema %}
+{
+    "name": "Playlist",
+    "target": "section",
+    "stylesheet": "fetch-playlist.css",
+    "javascript": "ct-common.js",
+    "settings": [
+        {
+            "type": "text",
+            "id": "playlist_id",
+            "label": "Playlist Id"
+        }
+    ]
+}
+{% endschema %}

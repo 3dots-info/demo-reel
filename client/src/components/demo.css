@@ -1,0 +1,27 @@
+.video-container {
+    display: flex;
+    gap: 10px;
+}
+
+.video-box {
+    width: 100px;
+    height: 500px;
+}
+
+/* Animation applied only when the second video appears */
+.slide-in {
+    opacity: 0;
+    transform: translateX(100px);
+    animation: slideIn 0.5s forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

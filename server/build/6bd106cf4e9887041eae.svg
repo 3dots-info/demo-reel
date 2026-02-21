@@ -1,0 +1,66 @@
+<svg width="136" height="89" viewBox="0 0 136 89" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="136" height="89" rx="2" fill="#EBEBEB"/>
+<rect width="136" height="89" rx="2" fill="#EBEBEB"/>
+<rect width="136" height="89" rx="2" fill="#F3F3F3"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M72.5 16C72.5 14.6193 73.6193 13.5 75 13.5H121C122.381 13.5 123.5 14.6193 123.5 16C123.5 17.3807 122.381 18.5 121 18.5H75C73.6193 18.5 72.5 17.3807 72.5 16Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M72.5 26C72.5 24.6193 73.6193 23.5 75 23.5H101C102.381 23.5 103.5 24.6193 103.5 26C103.5 27.3807 102.381 28.5 101 28.5H75C73.6193 28.5 72.5 27.3807 72.5 26Z" fill="white"/>
+<rect x="15" y="10" width="50" height="50" rx="2" fill="#EBEBEB"/>
+<rect x="15" y="10" width="50" height="50" rx="2" fill="#EBEBEB"/>
+<rect x="15" y="10" width="50" height="50" rx="2" fill="white"/>
+<rect x="15" y="62" width="15" height="15" rx="1" fill="#EBEBEB"/>
+<rect x="15" y="62" width="15" height="15" rx="1" fill="#EBEBEB"/>
+<rect x="15" y="62" width="15" height="15" rx="1" fill="white"/>
+<rect x="33" y="62" width="15" height="15" rx="1" fill="#EBEBEB"/>
+<rect x="33" y="62" width="15" height="15" rx="1" fill="#EBEBEB"/>
+<rect x="33" y="62" width="15" height="15" rx="1" fill="white"/>
+<rect x="50" y="62" width="15" height="15" rx="1" fill="#EBEBEB"/>
+<rect x="50" y="62" width="15" height="15" rx="1" fill="#EBEBEB"/>
+<rect x="50" y="62" width="15" height="15" rx="1" fill="white"/>
+<rect x="73" y="35" width="51" height="10" rx="1" fill="#EBEBEB"/>
+<rect x="73" y="35" width="51" height="10" rx="1" fill="#EBEBEB"/>
+<rect x="73" y="35" width="51" height="10" rx="1" fill="white"/>
+<path d="M120.97 60.4854L110.866 53.6187L110.866 67.3522L120.97 60.4854Z" fill="white"/>
+<g opacity="0.3">
+<rect width="136" height="89" rx="2" fill="#EBEBEB"/>
+<rect width="136" height="89" rx="2" fill="#EBEBEB"/>
+<rect width="136" height="89" rx="2" fill="black"/>
+</g>
+<rect x="43" y="4" width="51" height="82" rx="2" fill="#EBEBEB"/>
+<rect x="43" y="4" width="51" height="82" rx="2" fill="#EBEBEB"/>
+<rect x="43" y="4" width="51" height="82" rx="2" fill="#F3F3F3"/>
+<g filter="url(#filter0_dd_9_11715)">
+<rect x="46" y="74" width="10" height="10" rx="2" fill="#EBEBEB"/>
+<rect x="46" y="74" width="10" height="10" rx="2" fill="#EBEBEB"/>
+<rect x="46" y="74" width="10" height="10" rx="2" fill="white"/>
+<rect x="58" y="75" width="32" height="1" rx="0.5" fill="#EBEBEB"/>
+<rect x="58" y="75" width="32" height="1" rx="0.5" fill="#EBEBEB"/>
+<rect x="58" y="75" width="32" height="1" rx="0.5" fill="white"/>
+<rect x="58" y="80" width="32" height="2" rx="1" fill="#EBEBEB"/>
+<rect x="58" y="80" width="32" height="2" rx="1" fill="#EBEBEB"/>
+<rect x="58" y="80" width="32" height="2" rx="1" fill="white"/>
+<rect x="58" y="77" width="13.3333" height="1" rx="0.5" fill="#EBEBEB"/>
+<rect x="58" y="77" width="13.3333" height="1" rx="0.5" fill="#EBEBEB"/>
+<rect x="58" y="77" width="13.3333" height="1" rx="0.5" fill="white"/>
+<circle cx="88.5" cy="66.5" r="3.5" fill="white"/>
+<circle cx="88.5" cy="58.5" r="3.5" fill="white"/>
+<circle cx="88.5" cy="50.5" r="3.5" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_dd_9_11715" x="45.8" y="47" width="46.4" height="37.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.2"/>
+<feGaussianBlur stdDeviation="0.1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_9_11715"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.2"/>
+<feGaussianBlur stdDeviation="0.1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_9_11715" result="effect2_dropShadow_9_11715"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_9_11715" result="shape"/>
+</filter>
+</defs>
+</svg>
