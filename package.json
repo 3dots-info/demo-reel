@@ -1,0 +1,19 @@
+{
+    "name": "videovibe-shopify-app",
+    "version": "1.0.0",
+    "description": "VideoVibe Shopify App - PHP/Laravel + React/Vite",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently -k -r \"npm --prefix web run serve\" \"npm --prefix frontend run dev\"",
+        "build": "npm --prefix frontend run build",
+        "web-install": "cd web && composer install && php artisan key:generate && php artisan migrate",
+        "frontend-install": "cd frontend && npm install"
+    },
+    "devDependencies": {
+        "@shopify/cli": "3.x",
+        "concurrently": "^9.0.1"
+    },
+    "workspaces": [
+        "frontend"
+    ]
+}

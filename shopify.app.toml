@@ -1,0 +1,35 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+# Converted to PHP/Laravel from Node.js/Express
+
+client_id = "cc048b81781e82857c440cf6a5f3e418"
+name = "VideoVibeHemraj"
+handle = "videovibehemraj"
+application_url = "http://localhost:8000/api/auth"
+embedded = true
+
+[build]
+dev_store_url = "video-vibe-test.myshopify.com"
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+# PHP template convention: web directory is the server
+[web]
+root = "./web"
+commands.dev = "php artisan serve --port=8000"
+commands.build = "composer install --no-dev --optimize-autoloader"
+
+[access.admin]
+direct_api_mode = "online"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_products,write_products,read_themes,write_themes,write_files,read_files,read_orders,write_orders,read_publications,read_content"
+
+[auth]
+redirect_urls = [ "http://localhost:8000/api/auth/callback" ]
+
+[webhooks]
+api_version = "2025-10"
+
+[pos]
+embedded = false
